@@ -2,14 +2,26 @@
 // import reactLogo from './assets/react.svg'
 // import viteLogo from '/vite.svg'
 import './App.css'
+import ToDo from './Todo'
 
 function App() {
+
+  const time = 50;
   // const [count, setCount] = useState(0)
 
   return (
     <>      
       <h1>React Core concepts</h1>
-      <Student></Student>
+      <ToDo 
+        task="Learn React" 
+        isDone={true} 
+        time={time}></ToDo>
+      <ToDo 
+      task="Revise JS" 
+      isDone={false}></ToDo>
+      <ToDo task="Take a shower" isDone={true} time="100"></ToDo>
+
+      {/* <Student></Student>
       <Student></Student>
       <Person></Person>
       <Developer name="Mozumder" tech="JS"></Developer>
@@ -20,7 +32,7 @@ function App() {
       <Device name="Mobile" com="Samsung"></Device>
       <Device name="Tablat" com="TacHno"></Device>
       <Player name="Tamim" runs="5000"></Player>
-      <Player name="Mushi" runs="5000"></Player>
+      <Player name="Mushi" runs="5000"></Player> */}
     </>
   )
 }
