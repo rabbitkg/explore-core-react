@@ -3,30 +3,52 @@
 // import viteLogo from '/vite.svg'
 import './App.css'
 import ToDo from './Todo'
+import Actor from './Actor';
+import Singer from './singer';
 
 function App() {
 
-  const time = 50;
+  const actors = ['bappa raj', 'omar sunny', 'salman shah', 'josim', 'Anwar', 'Mofiz', 'Rajjak'];
+
+  const singers = [
+    { id: 1, name: 'Dr. Mahfuz', age: 68 },
+    { id: 2, name: 'Tahsan', age: 45 },
+    { id: 1, name: 'shuvro Deb', age: 57 }
+  ]
+
+  // const time = 50;
   // const [count, setCount] = useState(0)
 
   return (
     <>      
       <h1>React Core concepts</h1>
-      <ToDo 
+
+      {
+        singers.map(singer => <Singer key={singer.id} singer={singer}></Singer>)
+      }
+
+
+      {/* {
+        actors.map(actor => <Actor actor={actor}></Actor>)
+      } */}
+
+
+
+      {/* <ToDo 
         task="Learn React" 
         isDone={true} 
         time={time}></ToDo>
       <ToDo 
       task="Revise JS" 
       isDone={false}></ToDo>
-      <ToDo task="Take a shower" isDone={true} time="100"></ToDo>
+      <ToDo task="Take a shower" isDone={true} time="100"></ToDo> */}
 
       {/* <Student></Student>
       <Student></Student>
       <Person></Person>
       <Developer name="Mozumder" tech="JS"></Developer>
       <Developer name="Rajon" tech="Python"></Developer>
-      <Developer name="Sabana" tech="Java"></Developer>
+      <Developer name="Sab ana" tech="Java"></Developer>
       <br />
       <Device name="Laptop" com="Apple"></Device>
       <Device name="Mobile" com="Samsung"></Device>

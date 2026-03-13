@@ -25,8 +25,26 @@
 //             : {time}</li> : <li>Not Done: {task}</li>
 // }
 
+// // conditional rendering : 4 &&
+
+// export default function ToDo({task, isDone, time = 0}){
+//     return isDone && <li>Done Tasks: {task} time: {time}</li>
+// }
+
+
 // conditional rendering : 4 &&
 
+// conditional rendering: 6 use variable
+
 export default function ToDo({task, isDone, time = 0}){
-    return isDone && <li>Done Tasks: {task} time: {time}</li>
+    // const displayTime = time ? time : 100;
+    let listItem ;
+    
+    if (isDone === true) {
+        listItem = <li>Done: {task} time: {time ? 'I am done' : 'not done yet'}</li>
+    }
+    else{
+        listItem = <li>Pending: {task}</li>
+    }
+    return listItem;
 }
